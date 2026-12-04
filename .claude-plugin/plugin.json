@@ -1,0 +1,32 @@
+{
+  "name": "leadly-skills-pack-code",
+  "version": "0.5.1",
+  "displayName": "Leadly Skills Pack for coding agents",
+  "description": "Marketing data skills for Claude Code and Codex: keyword research, competitor ads, prospect lists, audits, ad creative. Each needs one tool and your own key, shows the cost and waits for your yes.",
+  "author": {
+    "name": "Leadly",
+    "email": "hello@leadly.sg",
+    "url": "https://www.leadly.sg"
+  },
+  "homepage": "https://www.leadly.sg",
+  "repository": "https://github.com/leadlysg/leadly-skills-pack-code",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "skills": [
+    "./skills/ad-images",
+    "./skills/ad-videos",
+    "./skills/analytics-search-console-report",
+    "./skills/business-crawl",
+    "./skills/competitor-google-ads",
+    "./skills/competitor-meta-ads",
+    "./skills/edit-caption-videos",
+    "./skills/find-prospect-emails",
+    "./skills/keyword-research",
+    "./skills/named-by-ai",
+    "./skills/prospect-audit-page",
+    "./skills/prospect-list",
+    "./skills/rank-tracking",
+    "./skills/send-leads-to-crm",
+    "./skills/site-seo-audit"
+  ]
+}
