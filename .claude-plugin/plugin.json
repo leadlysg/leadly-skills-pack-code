@@ -1,6 +1,6 @@
 {
   "name": "leadly-skills-pack-code",
-  "version": "0.7.0",
+  "version": "0.7.1",
   "displayName": "Leadly Skills Pack for coding agents",
   "description": "Marketing skills for Claude Code and Codex: ads and tracking, Google and AI search, CRM clean-up and lead routing. Scripts run in dry-run mode first, read your own keys from your environment, show any cost and wait for your yes.",
   "author": {
