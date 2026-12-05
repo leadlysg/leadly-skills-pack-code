@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.7.2 (2026-12-05)
+## 0.7.3 (2026-12-05)
 
 Version kept in step with the chat pack. No change to the skills.
 

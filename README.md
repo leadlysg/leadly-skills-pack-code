@@ -1,7 +1,7 @@
 # Leadly Skills Pack for coding agents
 
 23 marketing skills for Claude Code and Codex, built by [Leadly](https://www.leadly.sg) for small businesses in
-Singapore. Version 0.7.2. The pack for the Claude and ChatGPT chat apps is at
+Singapore. Version 0.7.3. The pack for the Claude and ChatGPT chat apps is at
 [leadlysg/leadly-skills-pack](https://github.com/leadlysg/leadly-skills-pack).
 
 Type **Leadly skills** and your agent asks which job you want. Or ask for a skill by name.
