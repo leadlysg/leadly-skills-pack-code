@@ -1,0 +1,24 @@
+{
+  "note": "The owner's first draft, pasted from their notes. Invented business. The worst case: an invented price, an invented discount and warranty, a No.1 claim, a phone number, a headline over 30 characters, a path over 15.",
+  "campaign": "Search - Aircon East",
+  "final_url": "https://breezeway-aircon.example/",
+  "ad_groups": [
+    {
+      "ad_group": "Aircon servicing",
+      "path1": "aircon-servicing",
+      "path2": "east",
+      "headlines": [
+        {"text": "Breezeway Aircon Care", "pin": "HEADLINE_1"},
+        {"text": "Aircon Servicing from S$35"},
+        {"text": "No.1 Aircon Service in Singapore"},
+        {"text": "WhatsApp 9123 4567"},
+        {"text": "Chemical Wash Specialists!!"},
+        {"text": "Serving Tampines and Bedok"}
+      ],
+      "descriptions": [
+        {"text": "Aircon servicing, chemical wash and gas top-up for homes in Tampines, Bedok and Pasir Ris."},
+        {"text": "Get 20% off your first chemical wash, with a 90-day warranty on every job we do."}
+      ]
+    }
+  ]
+}

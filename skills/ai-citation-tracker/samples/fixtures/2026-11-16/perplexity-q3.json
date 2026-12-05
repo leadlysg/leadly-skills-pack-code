@@ -1,0 +1,28 @@
+{
+ "id": "pplx_fixture",
+ "model": "sonar",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "Frostline Aircon is said to reply on WhatsApp and covers Pasir Ris and Tampines."
+   }
+  }
+ ],
+ "citations": [
+  "https://east-side-forum.example/threads/aircon-repair-whatsapp"
+ ],
+ "search_results": [
+  {
+   "title": "east-side-forum.example",
+   "url": "https://east-side-forum.example/threads/aircon-repair-whatsapp",
+   "date": "2026-11-01",
+   "snippet": "Page about aircon in Singapore."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 1200,
+  "completion_tokens": 300
+ }
+}

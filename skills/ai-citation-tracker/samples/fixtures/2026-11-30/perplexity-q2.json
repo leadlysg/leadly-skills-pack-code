@@ -1,0 +1,28 @@
+{
+ "id": "pplx_fixture",
+ "model": "sonar",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "Kallang Kool Aircon lists chemical wash prices."
+   }
+  }
+ ],
+ "citations": [
+  "https://home-guide-sg.example/chemical-wash-prices"
+ ],
+ "search_results": [
+  {
+   "title": "home-guide-sg.example",
+   "url": "https://home-guide-sg.example/chemical-wash-prices",
+   "date": "2026-11-01",
+   "snippet": "Page about aircon in Singapore."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 1200,
+  "completion_tokens": 300
+ }
+}

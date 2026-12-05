@@ -1,0 +1,10 @@
+# Example Wrangler configuration for the enquiry Worker. NOT CHECKED against a live Worker.
+# Keys are NOT written here: add each one as a secret (see reference/deployment_playbook.md).
+name = "enquiry-to-ads"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+ALLOWED_ORIGIN = "https://www.your-site.example"   # the owner's own site, exactly as the browser sends it
+SEND = "false"                                     # "true" only after the owner's yes
+META_API_VERSION = "v27.0"

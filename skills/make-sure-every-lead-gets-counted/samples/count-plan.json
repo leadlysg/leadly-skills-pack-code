@@ -1,0 +1,26 @@
+{
+  "site_name": "Sunbird Aircon Servicing (invented)",
+  "pixel_id": "111111111111111",
+  "google_tag_id": "G-TEST000001",
+  "currency": "SGD",
+  "pages": ["index.html", "services.html", "thank-you.html"],
+  "actions": [
+    {
+      "name": "Enquiry form sent",
+      "how": "thank_you_page",
+      "page": "thank-you.html",
+      "form_page": "index.html",
+      "meta_event": "Lead",
+      "ga4_event": "generate_lead"
+    },
+    {
+      "name": "WhatsApp button pressed",
+      "how": "click",
+      "page": "*",
+      "selector": "a[href*=\"wa.me\"]",
+      "selector_must_contain": "wa.me",
+      "meta_event": "Contact",
+      "ga4_event": "whatsapp_click"
+    }
+  ]
+}

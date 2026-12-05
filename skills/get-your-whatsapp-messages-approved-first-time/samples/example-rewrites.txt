@@ -1,0 +1,50 @@
+Category: utility
+Name: grooming_reminder
+Samples: 1=Mei Ling, 2=Biscuit, 3=Sat 14 Dec, 4=10.30am
+Hi {{1}}, this is a reminder of {{2}}'s grooming at Kopi Paws Grooming on {{3}} at {{4}}. Reply 1 to confirm or 2 to change the time.
+---
+Category: utility
+Name: pickup_ready
+Samples: 1=Mei Ling, 2=Biscuit
+Hi {{1}}, {{2}} is ready for pick-up at Kopi Paws Grooming in Hougang. See you soon!
+---
+Category: utility
+Name: booking_confirmed
+Samples: 1=Sat 14 Dec, 2=10.30am
+Your grooming booking at Kopi Paws Grooming on {{1}} at {{2}} is confirmed. Reply 2 if you need to change it.
+---
+Category: marketing
+Name: groom_again_offer
+Samples: 1=Mei Ling
+Hi {{1}}, thank you for visiting Kopi Paws Grooming. Book your next groom this month and get 20% off. Reply STOP to opt out.
+---
+Category: utility
+Name: groom_time
+Samples: 1=Mei Ling, 2=Sat 14 Dec, 3=10.30am
+Hi {{1}}, your groom is on {{2}} at {{3}}. Please arrive 10 minutes early.
+---
+Category: marketing
+Name: member_hello
+Samples: 1=Mei Ling, 2=Biscuit
+Hi {{1}}, it has been a while since we saw {{2}} at Kopi Paws Grooming. Reply to this message to book a groom, or reply STOP to opt out.
+---
+Category: utility
+Name: appointment_confirmed
+Samples: 1=Biscuit, 2=Sat 14 Dec, 3=10.30am
+Your appointment for {{1}} at Kopi Paws Grooming on {{2}} at {{3}} is confirmed. See you soon!
+---
+Category: marketing
+Name: christmas_bandana
+Footer: You joined our members list in Hougang.
+Buttons: Book a groom | Stop promotions
+Christmas special at Kopi Paws Grooming: book any full groom in December and get a free bandana for your dog.
+---
+Category: utility
+Name: booking_check
+Samples: 1=Biscuit
+To confirm your booking for {{1}}, please reply YES. We will see you at the counter.
+---
+Category: authentication
+Name: login_code
+Samples: 1=482913
+{{1}} is your verification code. For your security, do not share this code.

@@ -1,0 +1,12 @@
+{
+  "dimensionHeaders": [{"name": "sessionSource"}, {"name": "sessionMedium"}, {"name": "sessionCampaignName"}],
+  "metricHeaders": [{"name": "sessions", "type": "TYPE_INTEGER"}],
+  "rows": [
+    {"dimensionValues": [{"value": "(direct)"}, {"value": "(none)"}, {"value": "(direct)"}], "metricValues": [{"value": "200"}]},
+    {"dimensionValues": [{"value": "facebook"}, {"value": "paid_social"}, {"value": "chem_wash_dec"}], "metricValues": [{"value": "140"}]},
+    {"dimensionValues": [{"value": "google"}, {"value": "cpc"}, {"value": "aircon_search"}], "metricValues": [{"value": "90"}]},
+    {"dimensionValues": [{"value": "Facebook"}, {"value": "Paid_Social"}, {"value": "(not set)"}], "metricValues": [{"value": "60"}]},
+    {"dimensionValues": [{"value": "instagram"}, {"value": "(not set)"}, {"value": "chem_wash_dec"}], "metricValues": [{"value": "12"}]}
+  ],
+  "rowCount": 5
+}

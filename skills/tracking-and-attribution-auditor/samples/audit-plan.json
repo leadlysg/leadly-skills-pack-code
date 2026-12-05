@@ -1,0 +1,18 @@
+{
+  "business": "Tembusu Air Care (invented), aircon servicing in Tampines",
+  "meta_pixel_id": "111122223333444",
+  "ga4_id": "G-TEST12345",
+  "pages": [
+    {"url": "{BASE}/", "expect": {"meta": ["PageView"], "ga4": ["page_view"]}},
+    {"url": "{BASE}/offer.html", "expect": {"meta": ["PageView"], "ga4": ["page_view"]}},
+    {"url": "{BASE}/promo.html", "expect": {"meta": ["PageView"], "ga4": ["page_view"]}},
+    {"url": "{BASE}/thank-you.html", "expect": {"meta": ["PageView", "Lead"], "ga4": ["page_view", "generate_lead"]}},
+    {"url": "{BASE}/book.html", "fires": "on_submit", "expect": {"meta": ["Lead"], "ga4": ["generate_lead"]}},
+    {"url": "{BASE}/old-landing.html", "expect": {"meta": ["PageView"], "ga4": ["page_view"]}}
+  ],
+  "ad_links": [
+    "{BASE}/go/chem-wash?utm_source=facebook&utm_medium=paid_social&utm_campaign=chem_wash_dec",
+    "{BASE}/offer.html?utm_source=google&utm_medium=cpc&utm_campaign=aircon_search",
+    "{BASE}/offer.html?utm_source=Instagram&utm_campaign=chem_wash_dec"
+  ]
+}

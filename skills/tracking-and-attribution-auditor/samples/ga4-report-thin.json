@@ -1,0 +1,9 @@
+{
+  "dimensionHeaders": [{"name": "sessionSource"}, {"name": "sessionMedium"}, {"name": "sessionCampaignName"}],
+  "metricHeaders": [{"name": "sessions", "type": "TYPE_INTEGER"}],
+  "rows": [
+    {"dimensionValues": [{"value": "Facebook"}, {"value": "paid_social"}, {"value": "(not set)"}], "metricValues": [{"value": "9"}]},
+    {"dimensionValues": [{"value": "(direct)"}, {"value": "(none)"}, {"value": "(direct)"}], "metricValues": [{"value": "31"}]}
+  ],
+  "rowCount": 2
+}

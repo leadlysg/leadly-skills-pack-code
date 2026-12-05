@@ -1,0 +1,98 @@
+{
+  "_note": "Invented fixture standing in for accounts.locations.list with readMask name,title,storeCode,categories,regularHours,specialHours,profile,websiteUri,serviceItems. Field names from Google's Business Profile API reference; the shapes of specialHourPeriods and TimeOfDay are not checked.",
+  "locations": [
+    {
+      "name": "locations/1100000000000000001",
+      "title": "Breezeway Aircon Services Tampines",
+      "storeCode": "TPN01",
+      "categories": {"primaryCategory": {"name": "categories/gcid:air_conditioning_contractor", "displayName": "Air conditioning contractor"}},
+      "regularHours": {"periods": [
+        {"openDay": "MONDAY", "openTime": {"hours": 9}, "closeDay": "MONDAY", "closeTime": {"hours": 18}},
+        {"openDay": "TUESDAY", "openTime": {"hours": 9}, "closeDay": "TUESDAY", "closeTime": {"hours": 18}},
+        {"openDay": "WEDNESDAY", "openTime": {"hours": 9}, "closeDay": "WEDNESDAY", "closeTime": {"hours": 18}},
+        {"openDay": "THURSDAY", "openTime": {"hours": 9}, "closeDay": "THURSDAY", "closeTime": {"hours": 18}},
+        {"openDay": "FRIDAY", "openTime": {"hours": 9}, "closeDay": "FRIDAY", "closeTime": {"hours": 18}},
+        {"openDay": "SATURDAY", "openTime": {"hours": 9}, "closeDay": "SATURDAY", "closeTime": {"hours": 14}}
+      ]},
+      "specialHours": {"specialHourPeriods": [{"startDate": {"year": 2026, "month": 12, "day": 25}, "closed": true}]},
+      "profile": {"description": "Breezeway Aircon Services in Tampines services, washes and repairs home and office air conditioners. Our technicians arrive within the time slot we give you and explain every charge before starting."},
+      "websiteUri": "https://breezeway-aircon.example/tampines",
+      "serviceItems": [
+        {"freeFormServiceItem": {"category": "categories/gcid:air_conditioning_contractor", "label": {"displayName": "General servicing"}}},
+        {"freeFormServiceItem": {"category": "categories/gcid:air_conditioning_contractor", "label": {"displayName": "Chemical wash"}}},
+        {"freeFormServiceItem": {"category": "categories/gcid:air_conditioning_contractor", "label": {"displayName": "Gas top-up"}}}
+      ]
+    },
+    {
+      "name": "locations/1100000000000000002",
+      "title": "Breezeway Aircon Services Jurong West",
+      "storeCode": "JW02",
+      "categories": {"primaryCategory": {"name": "categories/gcid:air_conditioning_contractor", "displayName": "Air conditioning contractor"}},
+      "regularHours": {"periods": [
+        {"openDay": "MONDAY", "openTime": {"hours": 9}, "closeDay": "MONDAY", "closeTime": {"hours": 18}},
+        {"openDay": "TUESDAY", "openTime": {"hours": 9}, "closeDay": "TUESDAY", "closeTime": {"hours": 18}},
+        {"openDay": "WEDNESDAY", "openTime": {"hours": 9}, "closeDay": "WEDNESDAY", "closeTime": {"hours": 18}},
+        {"openDay": "THURSDAY", "openTime": {"hours": 9}, "closeDay": "THURSDAY", "closeTime": {"hours": 18}},
+        {"openDay": "FRIDAY", "openTime": {"hours": 9}, "closeDay": "FRIDAY", "closeTime": {"hours": 18}},
+        {"openDay": "SATURDAY", "openTime": {"hours": 9}, "closeDay": "SATURDAY", "closeTime": {"hours": 18}}
+      ]},
+      "profile": {"description": "Breezeway Aircon Services in Jurong West services and repairs home air conditioners across the west."},
+      "websiteUri": "https://breezeway-aircon.example/",
+      "serviceItems": [
+        {"freeFormServiceItem": {"category": "categories/gcid:air_conditioning_contractor", "label": {"displayName": "General servicing"}}},
+        {"freeFormServiceItem": {"category": "categories/gcid:air_conditioning_contractor", "label": {"displayName": "Chemical wash"}}},
+        {"freeFormServiceItem": {"category": "categories/gcid:air_conditioning_contractor", "label": {"displayName": "Gas top-up"}}}
+      ]
+    },
+    {
+      "name": "locations/1100000000000000003",
+      "title": "Breezeway Aircon Services Ang Mo Kio",
+      "storeCode": "AMK03",
+      "categories": {"primaryCategory": {"name": "categories/gcid:air_conditioning_contractor", "displayName": "Air conditioning contractor"}},
+      "regularHours": {"periods": [
+        {"openDay": "MONDAY", "openTime": {"hours": 10}, "closeDay": "MONDAY", "closeTime": {"hours": 20}},
+        {"openDay": "TUESDAY", "openTime": {"hours": 10}, "closeDay": "TUESDAY", "closeTime": {"hours": 20}},
+        {"openDay": "WEDNESDAY", "openTime": {"hours": 10}, "closeDay": "WEDNESDAY", "closeTime": {"hours": 20}},
+        {"openDay": "THURSDAY", "openTime": {"hours": 10}, "closeDay": "THURSDAY", "closeTime": {"hours": 20}},
+        {"openDay": "FRIDAY", "openTime": {"hours": 10}, "closeDay": "FRIDAY", "closeTime": {"hours": 20}},
+        {"openDay": "SATURDAY", "openTime": {"hours": 10}, "closeDay": "SATURDAY", "closeTime": {"hours": 20}}
+      ]},
+      "profile": {"description": "Breezeway Aircon Services in Ang Mo Kio services home air conditioners."},
+      "websiteUri": "https://breezeway-aircon.example/ang-mo-kio",
+      "serviceItems": [
+        {"structuredServiceItem": {"serviceTypeId": "job_type_id:aircon_repair"}},
+        {"freeFormServiceItem": {"category": "categories/gcid:air_conditioning_contractor", "label": {"displayName": "General servicing"}}}
+      ]
+    },
+    {
+      "name": "locations/1100000000000000005",
+      "title": "Breezeway Aircon Services Woodlands",
+      "storeCode": "WDL05",
+      "categories": {"primaryCategory": {"name": "categories/gcid:air_conditioning_contractor", "displayName": "Air conditioning contractor"}},
+      "regularHours": {"periods": [
+        {"openDay": "MONDAY", "openTime": {"hours": 9}, "closeDay": "MONDAY", "closeTime": {"hours": 18}},
+        {"openDay": "TUESDAY", "openTime": {"hours": 9}, "closeDay": "TUESDAY", "closeTime": {"hours": 18}},
+        {"openDay": "WEDNESDAY", "openTime": {"hours": 9}, "closeDay": "WEDNESDAY", "closeTime": {"hours": 18}},
+        {"openDay": "THURSDAY", "openTime": {"hours": 9}, "closeDay": "THURSDAY", "closeTime": {"hours": 18}},
+        {"openDay": "FRIDAY", "openTime": {"hours": 9}, "closeDay": "FRIDAY", "closeTime": {"hours": 18}}
+      ]},
+      "profile": {"description": "Breezeway Aircon Services in Woodlands services home air conditioners."},
+      "websiteUri": "https://breezeway-aircon.example/woodlands",
+      "serviceItems": [
+        {"freeFormServiceItem": {"category": "categories/gcid:air_conditioning_contractor", "label": {"displayName": "General servicing"}}},
+        {"freeFormServiceItem": {"category": "categories/gcid:air_conditioning_contractor", "label": {"displayName": "Chemical wash"}}}
+      ]
+    },
+    {
+      "name": "locations/1100000000000000006",
+      "title": "Breezeway Aircon Services Punggol",
+      "storeCode": "PGL06",
+      "profile": {"description": "Breezeway Aircon Services in Punggol."},
+      "websiteUri": "https://breezeway-aircon.example/punggol"
+    },
+    {
+      "name": "locations/1100000000000000007",
+      "title": "Breezeway Aircon (old listing)"
+    }
+  ]
+}

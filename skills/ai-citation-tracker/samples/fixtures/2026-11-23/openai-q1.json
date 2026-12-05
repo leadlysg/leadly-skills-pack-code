@@ -1,0 +1,35 @@
+{
+ "id": "resp_fixture",
+ "object": "response",
+ "model": "gpt-6.2-astra",
+ "output": [
+  {
+   "type": "web_search_call",
+   "id": "ws_fixture",
+   "status": "completed"
+  },
+  {
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "output_text",
+     "text": "Bedok Breeze Aircon and Kallang Kool Aircon both appear in recent reviews of servicing in Bedok.",
+     "annotations": [
+      {
+       "type": "url_citation",
+       "url": "https://aircon-reviews-sg.example/east-singapore-aircon-servicing",
+       "title": "aircon-reviews-sg.example",
+       "start_index": 0,
+       "end_index": 96
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "input_tokens": 7400,
+  "output_tokens": 410
+ }
+}

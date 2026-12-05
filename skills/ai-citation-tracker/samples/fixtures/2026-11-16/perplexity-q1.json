@@ -1,0 +1,35 @@
+{
+ "id": "pplx_fixture",
+ "model": "sonar",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "Kallang Kool Aircon is frequently recommended for servicing in Bedok."
+   }
+  }
+ ],
+ "citations": [
+  "https://aircon-reviews-sg.example/east-singapore-aircon-servicing",
+  "https://kallangkool.example/"
+ ],
+ "search_results": [
+  {
+   "title": "aircon-reviews-sg.example",
+   "url": "https://aircon-reviews-sg.example/east-singapore-aircon-servicing",
+   "date": "2026-11-01",
+   "snippet": "Page about aircon in Singapore."
+  },
+  {
+   "title": "kallangkool.example",
+   "url": "https://kallangkool.example/",
+   "date": "2026-11-01",
+   "snippet": "Page about aircon in Singapore."
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 1200,
+  "completion_tokens": 300
+ }
+}

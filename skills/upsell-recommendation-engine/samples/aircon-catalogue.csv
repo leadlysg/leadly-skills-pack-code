@@ -1,0 +1,8 @@
+Item,Kind,Status,Price (S$)
+General servicing,main,current,60
+Chemical wash,main,current,90
+Chemical overhaul,main,current,180
+Gas top-up,add-on,current,50
+Condenser cleaning,add-on,current,40
+Anti-bacterial treatment,add-on,current,30
+Aircon cover,add-on,discontinued,25

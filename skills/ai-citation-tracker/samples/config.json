@@ -1,0 +1,56 @@
+{
+  "_note": "Invented business for the sample. The owner replaces business, rivals and questions with their own. Prices: search fees were read on the makers' pages on 5 Dec 2026 (see reference/data_sources.md); token prices are left empty for the owner to fill in from each maker's pricing page, for the model they choose.",
+  "business": {
+    "name": "Bedok Breeze Aircon",
+    "aliases": ["Bedok Breeze", "BedokBreeze", "Bedok Breeze Air-con"],
+    "website": "bedokbreeze-aircon.example"
+  },
+  "rivals": [
+    {"name": "Kallang Kool Aircon", "aliases": ["Kallang Kool"]},
+    {"name": "Frostline Aircon", "aliases": ["Frostline"]}
+  ],
+  "questions": [
+    {"id": "q1", "text": "Who is the best aircon servicing company in Bedok?"},
+    {"id": "q2", "text": "Which aircon company in Singapore does a chemical wash for a fair price?"},
+    {"id": "q3", "text": "Can you recommend an aircon repair service in east Singapore that replies on WhatsApp?"}
+  ],
+  "location": {"country": "SG", "city": "Singapore", "timezone": "Asia/Singapore"},
+  "us_dollar_to_sgd": null,
+  "runs_per_month": 4,
+  "providers": {
+    "openai": {
+      "enabled": true,
+      "model": "gpt-6.2-astra",
+      "key_env": "OPENAI_API_KEY",
+      "search_fee_per_1000_us_dollars": 10.0,
+      "searches_per_answer_upper": 3,
+      "input_per_million_us_dollars": null,
+      "output_per_million_us_dollars": null,
+      "expected_input_tokens": 8000,
+      "expected_output_tokens": 600
+    },
+    "anthropic": {
+      "enabled": true,
+      "model": "claude-opus-5-5",
+      "key_env": "ANTHROPIC_API_KEY",
+      "api_version": "2026-10-21",
+      "search_fee_per_1000_us_dollars": 10.0,
+      "searches_per_answer_upper": 3,
+      "input_per_million_us_dollars": null,
+      "output_per_million_us_dollars": null,
+      "expected_input_tokens": 8000,
+      "expected_output_tokens": 600
+    },
+    "perplexity": {
+      "enabled": true,
+      "model": "sonar",
+      "key_env": "PERPLEXITY_API_KEY",
+      "search_fee_per_1000_us_dollars": null,
+      "searches_per_answer_upper": 1,
+      "input_per_million_us_dollars": null,
+      "output_per_million_us_dollars": null,
+      "expected_input_tokens": 1500,
+      "expected_output_tokens": 600
+    }
+  }
+}

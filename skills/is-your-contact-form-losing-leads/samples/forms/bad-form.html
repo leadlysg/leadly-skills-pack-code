@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Get a quote | Kemuning Plumbing</title></head>
+<body>
+<h1>Get a free quote</h1>
+<form id="quote" action="#">
+  <label for="fn">Full name</label> <input id="fn" name="fullname" required pattern="[A-Za-z ]+">
+  <label for="em">Email</label> <input id="em" name="email" type="email" required>
+  <label for="ph">Contact number</label> <input id="ph" name="phone" type="tel" required pattern="[0-9]{8}" maxlength="8">
+  <label for="pc">Postal code</label> <input id="pc" name="postal" required>
+  <label for="bl">Block and street</label> <input id="bl" name="street" required>
+  <label for="un">Unit number</label> <input id="un" name="unit" required>
+  <label for="bt">Best time to call</label> <input id="bt" name="besttime" required>
+  <label for="hd">How did you hear about us?</label>
+  <select id="hd" name="heard" required><option value="">Choose one</option><option value="google">Google</option><option value="friend">A friend</option></select>
+  <label for="ms">Describe the problem</label> <textarea id="ms" name="message" required></textarea>
+  <button type="submit">Get my quote</button>
+</form>
+<script>
+  // The site builder's script swallows the submit and never sends it anywhere.
+  document.getElementById('quote').addEventListener('submit', function (e) { e.preventDefault(); });
+</script>
+</body></html>

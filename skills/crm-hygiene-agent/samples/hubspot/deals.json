@@ -1,0 +1,12 @@
+{
+  "_note": "Invented fixture standing in for a HubSpot deals search response. dealname, dealstage, pipeline, amount, closedate and hubspot_owner_id appear in HubSpot's deals guide; notes_last_updated (shown as Last activity date) and hs_lastmodifieddate are not checked.",
+  "total": 6,
+  "results": [
+    {"id": "201", "properties": {"dealname": "Office aircon contract - Jurong East", "dealstage": "appointmentscheduled", "pipeline": "default", "amount": "5400", "closedate": "2026-12-31", "hubspot_owner_id": "9001", "notes_last_updated": "2026-10-01T02:00:00Z", "hs_lastmodifieddate": "2026-12-04T22:00:00Z"}},
+    {"id": "202", "properties": {"dealname": "Condo servicing - Tampines", "dealstage": "qualifiedtobuy", "pipeline": "default", "amount": "720", "closedate": "", "hubspot_owner_id": "9001", "notes_last_updated": "2026-11-28T02:00:00Z", "hs_lastmodifieddate": "2026-11-28T02:00:00Z"}},
+    {"id": "203", "properties": {"dealname": "Shophouse install - Geylang", "dealstage": "closedwon", "pipeline": "default", "amount": "4100", "closedate": "2026-06-05", "hubspot_owner_id": "9001", "notes_last_updated": "2026-06-01T02:00:00Z", "hs_lastmodifieddate": "2026-06-05T02:00:00Z"}},
+    {"id": "204", "properties": {"dealname": "Restaurant aircon repair - Bedok", "dealstage": "presentationscheduled", "pipeline": "default", "amount": "900", "closedate": "", "hubspot_owner_id": "", "notes_last_updated": "", "hs_lastmodifieddate": "2026-12-03T22:00:00Z"}},
+    {"id": "205", "properties": {"dealname": "HDB 4-room servicing - Woodlands", "dealstage": "decisionmakerboughtin", "pipeline": "default", "amount": "380", "closedate": "", "hubspot_owner_id": "9001", "notes_last_updated": "2026-11-04T02:00:00Z", "hs_lastmodifieddate": "2026-11-04T02:00:00Z"}},
+    {"id": "206", "properties": {"dealname": "Office move - Raffles Place", "dealstage": "closedlost", "pipeline": "default", "amount": "2600", "closedate": "2026-09-30", "hubspot_owner_id": "", "notes_last_updated": "", "hs_lastmodifieddate": "2026-09-30T02:00:00Z"}}
+  ]
+}

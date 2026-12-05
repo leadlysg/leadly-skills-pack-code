@@ -1,0 +1,124 @@
+[
+ {
+  "data": [
+   {
+    "ad_id": "120219900000000001",
+    "ad_name": "Aircon chemical wash, Jurong West",
+    "impressions": "900",
+    "reach": "882",
+    "frequency": "1.020000",
+    "spend": "12.00",
+    "inline_link_clicks": "11",
+    "actions": [
+     {
+      "action_type": "link_click",
+      "value": "11"
+     }
+    ],
+    "account_currency": "SGD",
+    "date_start": "2026-12-01",
+    "date_stop": "2026-12-01"
+   },
+   {
+    "ad_id": "120219900000000002",
+    "ad_name": "Aircon servicing promo video",
+    "impressions": "700",
+    "reach": "693",
+    "frequency": "1.010000",
+    "spend": "10.00",
+    "inline_link_clicks": "6",
+    "actions": [
+     {
+      "action_type": "link_click",
+      "value": "6"
+     }
+    ],
+    "account_currency": "SGD",
+    "date_start": "2026-12-01",
+    "date_stop": "2026-12-01"
+   },
+   {
+    "ad_id": "120219900000000001",
+    "ad_name": "Aircon chemical wash, Jurong West",
+    "impressions": "900",
+    "reach": "882",
+    "frequency": "1.020000",
+    "spend": "12.00",
+    "inline_link_clicks": "11",
+    "actions": [
+     {
+      "action_type": "link_click",
+      "value": "11"
+     },
+     {
+      "action_type": "lead",
+      "value": "1"
+     }
+    ],
+    "account_currency": "SGD",
+    "date_start": "2026-12-02",
+    "date_stop": "2026-12-02"
+   },
+   {
+    "ad_id": "120219900000000002",
+    "ad_name": "Aircon servicing promo video",
+    "impressions": "700",
+    "reach": "693",
+    "frequency": "1.010000",
+    "spend": "10.00",
+    "inline_link_clicks": "6",
+    "actions": [
+     {
+      "action_type": "link_click",
+      "value": "6"
+     }
+    ],
+    "account_currency": "SGD",
+    "date_start": "2026-12-02",
+    "date_stop": "2026-12-02"
+   },
+   {
+    "ad_id": "120219900000000001",
+    "ad_name": "Aircon chemical wash, Jurong West",
+    "impressions": "900",
+    "reach": "882",
+    "frequency": "1.020000",
+    "spend": "12.00",
+    "inline_link_clicks": "11",
+    "actions": [
+     {
+      "action_type": "link_click",
+      "value": "11"
+     }
+    ],
+    "account_currency": "SGD",
+    "date_start": "2026-12-03",
+    "date_stop": "2026-12-03"
+   },
+   {
+    "ad_id": "120219900000000002",
+    "ad_name": "Aircon servicing promo video",
+    "impressions": "700",
+    "reach": "693",
+    "frequency": "1.010000",
+    "spend": "10.00",
+    "inline_link_clicks": "6",
+    "actions": [
+     {
+      "action_type": "link_click",
+      "value": "6"
+     }
+    ],
+    "account_currency": "SGD",
+    "date_start": "2026-12-03",
+    "date_stop": "2026-12-03"
+   }
+  ],
+  "paging": {
+   "cursors": {
+    "before": "A",
+    "after": "B"
+   }
+  }
+ }
+]

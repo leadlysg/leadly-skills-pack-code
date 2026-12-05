@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Contact | Pelangi Home Cleaning</title></head>
+<body>
+<h1>Contact us</h1>
+<p>Fill in the form and we will reply within a day.</p>
+<!-- A site-builder page: the form is served from another address inside a frame. The test fills in FORM_ORIGIN. -->
+<iframe id="formframe" title="Enquiry form" width="600" height="400"></iframe>
+<script>
+  // With no ?form=, the frame points at a form service that never answers (.invalid never resolves): the worst case.
+  const origin = new URLSearchParams(location.search).get('form');
+  document.getElementById('formframe').src = origin ? origin + '/embedded-form.html' : 'https://forms.invalid/embed/1234';
+</script>
+</body></html>

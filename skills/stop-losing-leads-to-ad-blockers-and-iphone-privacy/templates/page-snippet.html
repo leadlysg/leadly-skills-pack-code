@@ -1,0 +1,37 @@
+<!--
+  Add to the owner's enquiry page, after the Meta Pixel base code. One event ID is made in the browser and used
+  twice: by the pixel (eventID) and by the Worker (event_id for Meta, transactionId for Google), so Meta counts the
+  enquiry once. Shown to the owner as a diff and applied only after a yes.
+  Replace WORKER_URL and the field names (#enquiry-form, email, phone, the ads_consent tick box) with the owner's own.
+-->
+<script>
+(function () {
+  var g = new URLSearchParams(location.search).get('gclid');
+  if (g) sessionStorage.setItem('gclid', g);
+  var form = document.querySelector('#enquiry-form');
+  if (!form) return;
+  function cookie(name) {
+    var m = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
+    return m ? decodeURIComponent(m[1]) : '';
+  }
+  form.addEventListener('submit', function () {
+    var eventId = 'lead-' + crypto.randomUUID();
+    var tick = form.querySelector('[name="ads_consent"]');
+    var consent = tick ? (tick.checked ? 'granted' : 'denied') : '';
+    if (window.fbq) fbq('track', 'Lead', {}, { eventID: eventId });
+    var body = {
+      event_id: eventId,
+      page_url: location.href,
+      email: (form.querySelector('[name="email"]') || {}).value || '',
+      phone: (form.querySelector('[name="phone"]') || {}).value || '',
+      consent_ad_user_data: consent,
+      consent_ad_personalization: consent,
+      fbp: cookie('_fbp'),
+      fbc: cookie('_fbc'),
+      gclid: sessionStorage.getItem('gclid') || ''
+    };
+    fetch('WORKER_URL', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+                          body: JSON.stringify(body), keepalive: true });
+  });
+})();
+</script>

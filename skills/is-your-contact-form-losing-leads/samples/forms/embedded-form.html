@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Enquiry form (served by a form service)</title></head>
+<body>
+<form id="enq">
+  <input name="name" aria-label="Name" required>
+  <input name="email" type="email" aria-label="Email" required>
+  <input name="mobile" aria-label="Mobile (WhatsApp)" inputmode="tel">
+  <textarea name="details" aria-label="Tell us about your home"></textarea>
+  <button>Submit</button>
+</form>
+<p id="done" hidden>Thanks! We'll be in touch within one working day.</p>
+<script>
+  document.getElementById('enq').addEventListener('submit', async function (e) {
+    e.preventDefault();
+    const r = await fetch('/api/enquiry', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(Object.fromEntries(new FormData(this))) });
+    if (r.ok) { this.hidden = true; document.getElementById('done').hidden = false; }
+  });
+</script>
+</body></html>

@@ -1,0 +1,64 @@
+Customer,Mobile,Date,Service,Amount (S$)
+Tan Wei Jie,+65 8123 4100,01/03/2026,General servicing,60
+Tan Wei Jie,+65 8123 4100,01/09/2026,Gas top-up,50
+Tan Wei Jie,+65 8123 4100,01/09/2026,Anti-bacterial treatment,30
+Tan Wei Jie,+65 8123 4100,01/03/2026,Aircon cover,25
+Nurul Huda binte Ahmad,9123 4101,02/03/2026,Chemical wash,90
+Nurul Huda binte Ahmad,9123 4101,02/09/2026,General servicing,60
+Ravi s/o Kumar,9123 4102,03/03/2026,Chemical overhaul,180
+Ravi s/o Kumar,9123 4102,03/09/2026,Condenser cleaning,40
+Chloe Lim,+65 8123 4103,04/03/2026,General servicing,60
+Chloe Lim,+65 8123 4103,04/09/2026,Chemical wash,90
+Marcus Ong,9123 4104,05/03/2026,Chemical wash,90
+Marcus Ong,9123 4104,05/09/2026,Gas top-up,50
+Siti Aminah,9123 4105,06/03/2026,Chemical overhaul,180
+Siti Aminah,9123 4105,06/09/2026,General servicing,60
+Siti Aminah,9123 4105,06/09/2026,Anti-bacterial treatment,30
+Jason Koh,+65 8123 4106,07/03/2026,General servicing,60
+Jason Koh,+65 8123 4106,07/09/2026,Condenser cleaning,40
+Priya Nair,9123 4107,08/03/2026,Chemical wash,90
+Priya Nair,9123 4107,08/09/2026,Chemical wash,90
+Priya Nair,9123 4107,08/03/2026,Aircon cover,25
+Daniel Teo,9123 4108,09/03/2026,Chemical overhaul,180
+Daniel Teo,9123 4108,09/09/2026,Gas top-up,50
+Mei Ling Goh,+65 8123 4109,10/03/2026,General servicing,60
+Mei Ling Goh,+65 8123 4109,10/09/2026,General servicing,60
+Farid Rahman,9123 4110,11/03/2026,Chemical wash,90
+Farid Rahman,9123 4110,11/09/2026,Condenser cleaning,40
+Farid Rahman,9123 4110,11/09/2026,Anti-bacterial treatment,30
+Grace Chua,9123 4111,12/03/2026,Chemical overhaul,180
+Grace Chua,9123 4111,12/09/2026,Chemical wash,90
+Kelvin Ho,+65 8123 4112,13/03/2026,General servicing,60
+Kelvin Ho,+65 8123 4112,13/09/2026,Gas top-up,50
+Aisha Begum,9123 4113,14/03/2026,Chemical wash,90
+Aisha Begum,9123 4113,14/09/2026,General servicing,60
+Bryan Seah,9123 4114,15/03/2026,Chemical overhaul,180
+Bryan Seah,9123 4114,15/09/2026,Condenser cleaning,40
+Bryan Seah,9123 4114,15/03/2026,Aircon cover,25
+Joanne Yeo,+65 8123 4115,16/03/2026,General servicing,60
+Joanne Yeo,+65 8123 4115,16/09/2026,Chemical wash,90
+Joanne Yeo,+65 8123 4115,16/09/2026,Anti-bacterial treatment,30
+Hafiz Ismail,9123 4116,17/03/2026,Chemical wash,90
+Hafiz Ismail,9123 4116,17/09/2026,Gas top-up,50
+Linda Wong,9123 4117,18/03/2026,Chemical overhaul,180
+Linda Wong,9123 4117,18/09/2026,General servicing,60
+Edmund Chia,+65 8123 4118,19/03/2026,General servicing,60
+Edmund Chia,+65 8123 4118,19/09/2026,Condenser cleaning,40
+Rachel Low,9123 4119,20/03/2026,Chemical wash,90
+Rachel Low,9123 4119,20/09/2026,Chemical wash,90
+Suresh Pillai,9123 4120,21/03/2026,Chemical overhaul,180
+Suresh Pillai,9123 4120,21/09/2026,Gas top-up,50
+Suresh Pillai,9123 4120,21/09/2026,Anti-bacterial treatment,30
+Wendy Ng,+65 8123 4121,22/03/2026,General servicing,60
+Wendy Ng,+65 8123 4121,22/09/2026,General servicing,60
+Wendy Ng,+65 8123 4121,22/03/2026,Aircon cover,25
+Lim Ah Kow,9123 4122,23/03/2026,Chemical wash,90
+Lim Ah Kow,9123 4122,,Gas top-up,50
+Benjamin Sim,9123 4123,24/03/2026,Chemical overhaul,180
+Fatimah Yusof,+65 8123 4124,25/03/2026,General servicing,60
+Alvin Quek,9123 4125,26/03/2026,Chemical wash,90
+Shirley Tay,9123 4126,27/03/2026,Chemical overhaul,180
+Zul Hakim,+65 8123 4127,01/03/2026,General servicing,60
+Vanessa Lee,9123 4128,02/03/2026,Chemical wash,90
+Henry Foo,9123 4129,03/03/2026,Chemical overhaul,180
+Walk-in,,14/10/2026,Gas top-up,50

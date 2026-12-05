@@ -1,0 +1,51 @@
+Order ID,Customer ID,Date,Service,Amount
+T1046,C19,01/06/2025,bath and tidy,55.00
+T1014,C06,06/07/2025,full groom,85.00
+T1015,C06,31/08/2025,full groom,85.00
+T1016,C06,12/10/2025,nail trim,20.00
+T1043,C18,01/04/2026,full groom,85.00
+T1004,C02,17/04/2026,full groom,85.00
+T1007,C03,09/05/2026,full groom,85.00
+T1024,C11,18/05/2026,full groom,85.00
+T1021,C09,20/05/2026,full groom,85.00
+T1044,C18,20/05/2026,full groom,85.00
+T1005,C02,22/05/2026,full groom,85.00
+T1010,C04,28/05/2026,full groom,85.00
+T1039,C16,18/06/2026,full groom,85.00
+T1008,C03,20/06/2026,full groom,85.00
+T1025,C11,29/06/2026,full groom,85.00
+T1022,C09,01/07/2026,full groom,85.00
+T1045,C18,01/07/2026,full groom,85.00
+T1033,C14,03/07/2026,full groom,85.00
+T1011,C04,09/07/2026,full groom,85.00
+T1006,C02,10/07/2026,full groom,85.00
+T1047,C20,13/07/2026,full groom,85.00
+T1030,C13,23/07/2026,full groom,85.00
+T1020,C08,25/07/2026,bath and tidy,55.00
+T1040,C16,30/07/2026,full groom,85.00
+T1009,C03,01/08/2026,bath and tidy,55.00
+T1023,C09,05/08/2026,full groom,85.00
+T1017,C07,07/08/2026,full groom,85.00
+T1026,C11,10/08/2026,full groom,85.00
+T1027,C12,10/08/2026,full groom,85.00
+T1034,C14,14/08/2026,full groom,85.00
+T1050,C13,,nail trim,20.00
+T1013,C05,15/08/2026,full groom,85.00
+T1012,C04,20/08/2026,full groom,85.00
+T1048,C20,24/08/2026,full groom,85.00
+T1001,C01,28/08/2026,full groom,85.00
+T1031,C13,03/09/2026,full groom,85.00
+T1036,C15,05/09/2026,full groom,85.00
+T1041,C16,10/09/2026,bath and tidy,55.00
+T1018,C07,18/09/2026,full groom,85.00
+T1028,C12,21/09/2026,full groom,85.00
+T1035,C14,25/09/2026,nail trim,20.00
+T1049,C20,05/10/2026,full groom,85.00
+T1002,C01,09/10/2026,full groom,85.00
+T1032,C13,15/10/2026,full groom,85.00
+T1037,C15,17/10/2026,full groom,85.00
+T1019,C07,30/10/2026,bath and tidy,55.00
+T1029,C12,02/11/2026,bath and tidy,55.00
+T1042,C17,15/11/2026,full groom,85.00
+T1003,C01,20/11/2026,full groom,85.00
+T1038,C15,28/11/2026,full groom,85.00

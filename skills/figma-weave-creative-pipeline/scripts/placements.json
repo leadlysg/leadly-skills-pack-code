@@ -1,0 +1,45 @@
+{
+  "_read": "Sizes and safe zones from Meta's and Google's own help pages, read 5 Dec 2026. Sources are in reference/data_sources.md. A field set to null was not published by the maker on the pages read: the checker does not invent it.",
+  "meta_feed_4x5": {
+    "label": "Meta Feed (Facebook and Instagram), vertical 4:5",
+    "kind": "image", "ratio": [4, 5], "recommended": [1440, 1800], "minimum": [null, 750],
+    "max_kb": null, "formats": ["jpg", "png"],
+    "safe_zone": "Meta: keep the bottom and side edges free of text and logos (no percentages published for Feed)"
+  },
+  "meta_feed_1x1": {
+    "label": "Meta Feed (Facebook and Instagram), square 1:1",
+    "kind": "image", "ratio": [1, 1], "recommended": [1080, 1080], "minimum": null,
+    "max_kb": null, "formats": ["jpg", "png"],
+    "safe_zone": "Meta: keep the bottom and side edges free of text and logos (no percentages published for Feed)"
+  },
+  "meta_story_9x16": {
+    "label": "Meta Stories and Reels image, 9:16",
+    "kind": "image", "ratio": [9, 16], "recommended": [1440, 2560], "minimum": [500, null],
+    "max_kb": 30720, "formats": ["jpg", "png"],
+    "safe_zone": "Meta: leave about 14% at the top, 35% at the bottom and 6% each side free of text and logos"
+  },
+  "meta_reels_video_9x16": {
+    "label": "Meta Reels and Stories video, 9:16",
+    "kind": "video", "ratio": [9, 16], "recommended": null, "minimum": null,
+    "max_kb": null, "formats": ["mp4", "mov"],
+    "safe_zone": "Meta: same as 9:16 Stories and Reels (14% top, 35% bottom, 6% sides); pixel size not checked"
+  },
+  "google_pmax_landscape": {
+    "label": "Google Performance Max image, horizontal 1.91:1",
+    "kind": "image", "ratio": [1200, 628], "recommended": [1200, 628], "minimum": [600, 314],
+    "max_kb": 5120, "formats": ["jpg", "png"],
+    "safe_zone": "Google: keep content in the centre 80% of the image"
+  },
+  "google_pmax_square": {
+    "label": "Google Performance Max image, square 1:1",
+    "kind": "image", "ratio": [1, 1], "recommended": [1200, 1200], "minimum": [300, 300],
+    "max_kb": 5120, "formats": ["jpg", "png"],
+    "safe_zone": "Google: keep content in the centre 80% of the image"
+  },
+  "google_pmax_portrait": {
+    "label": "Google Performance Max image, vertical 4:5",
+    "kind": "image", "ratio": [4, 5], "recommended": [960, 1200], "minimum": [480, 600],
+    "max_kb": 5120, "formats": ["jpg", "png"],
+    "safe_zone": "Google: keep content in the centre 80% of the image"
+  }
+}

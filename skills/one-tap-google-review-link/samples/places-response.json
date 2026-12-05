@@ -1,0 +1,22 @@
+{
+  "places": [
+    {
+      "id": "ChIJEXAMPLEinventedPlaceId0001",
+      "displayName": { "text": "Lorong Lime Plumbing", "languageCode": "en" },
+      "formattedAddress": "Blk 000 Lorong 0 Toa Payoh, #01-00, Singapore 310000",
+      "googleMapsLinks": {
+        "writeAReviewUri": "https://www.google.com/maps/place/EXAMPLE-invented-review-link"
+      }
+    },
+    {
+      "id": "ChIJEXAMPLEinventedPlaceId0002",
+      "displayName": { "text": "Lorong Lime Plumbing (Bishan branch)", "languageCode": "en" },
+      "formattedAddress": "Blk 000 Bishan Street 00, #01-00, Singapore 570000"
+    },
+    {
+      "id": "ChIJEXAMPLEinventedPlaceId0003",
+      "displayName": { "text": "Lime Plumbing & Sanitary", "languageCode": "en" },
+      "formattedAddress": "000 Toa Payoh Industrial Park, Singapore 319000"
+    }
+  ]
+}

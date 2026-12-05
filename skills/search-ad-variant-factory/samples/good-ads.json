@@ -1,0 +1,28 @@
+{
+  "note": "Written from source-facts.md only, in the brand voice. Invented business. 'fact' gives the line in the facts file each one rests on.",
+  "campaign": "Search - Aircon East",
+  "final_url": "https://breezeway-aircon.example/",
+  "ad_groups": [
+    {
+      "ad_group": "Aircon servicing",
+      "path1": "aircon",
+      "path2": "servicing",
+      "headlines": [
+        {"text": "Breezeway Aircon Care", "pin": "HEADLINE_1", "fact": "1"},
+        {"text": "Aircon Servicing for Homes", "fact": "2"},
+        {"text": "Chemical Wash and Gas Top-Up", "fact": "2"},
+        {"text": "Serving Tampines and Bedok", "fact": "3"},
+        {"text": "Aircon Care in Pasir Ris", "fact": "3"},
+        {"text": "Every Filter Cleaned", "fact": "4"},
+        {"text": "Filters & Drain Pipes Cleaned", "fact": "4"},
+        {"text": "Open Monday to Saturday", "fact": "5"},
+        {"text": "WhatsApp Us for a Quote", "fact": "6"}
+      ],
+      "descriptions": [
+        {"text": "Aircon servicing, chemical wash and gas top-up for homes in Tampines, Bedok and Pasir Ris.", "fact": "2, 3"},
+        {"text": "Our technicians clean every filter and drain pipe. WhatsApp us for a quote.", "fact": "4, 6"},
+        {"text": "Open Monday to Saturday, 9am to 6pm. Send us a WhatsApp message for a quote.", "fact": "5, 6"}
+      ]
+    }
+  ]
+}

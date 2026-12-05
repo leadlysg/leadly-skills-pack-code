@@ -1,0 +1,62 @@
+{
+ "business": "Tembusu Cool Aircon (invented example)",
+ "points": {
+  "service": 2,
+  "area": 1,
+  "timing": 1,
+  "budget": 1
+ },
+ "services": [
+  {
+   "name": "Chemical wash",
+   "words": [
+    "chemical wash",
+    "chemical overhaul"
+   ]
+  },
+  {
+   "name": "Aircon servicing",
+   "words": [
+    "servicing",
+    "general service"
+   ]
+  },
+  {
+   "name": "Aircon repair",
+   "words": [
+    "repair",
+    "leak",
+    "leaking",
+    "not cold",
+    "noisy"
+   ]
+  },
+  {
+   "name": "Installation",
+   "words": [
+    "install",
+    "installation",
+    "installing"
+   ]
+  }
+ ],
+ "areas": [
+  "Jurong West",
+  "Jurong East",
+  "Bukit Batok",
+  "Clementi",
+  "Tengah",
+  "Choa Chu Kang"
+ ],
+ "timing_words": [
+  "today",
+  "tonight",
+  "tomorrow",
+  "this week",
+  "next week",
+  "this weekend",
+  "asap",
+  "urgent",
+  "as soon as"
+ ]
+}

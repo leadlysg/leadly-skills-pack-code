@@ -1,0 +1,10 @@
+{
+  "tag": [
+    {"tagId": "3", "name": "Meta Pixel base", "type": "html", "firingTriggerId": ["2147479553"],
+     "parameter": [{"key": "html", "type": "template", "value": "<script>fbq('init', '111122223333444'); fbq('track', 'PageView');</script>"}]},
+    {"tagId": "7", "name": "Meta Pixel base (copy)", "type": "html", "firingTriggerId": ["2147479553"],
+     "parameter": [{"key": "html", "type": "template", "value": "<script>fbq('init', '111122223333444'); fbq('track', 'PageView');</script>"}]},
+    {"tagId": "9", "name": "Old pixel test", "type": "html", "paused": true, "firingTriggerId": ["2147479553"],
+     "parameter": [{"key": "html", "type": "template", "value": "<script>fbq('init', '999988887777666'); fbq('track', 'PageView');</script>"}]}
+  ]
+}

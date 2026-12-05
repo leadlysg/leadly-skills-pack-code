@@ -1,0 +1,62 @@
+{
+ "id": "msg_fixture",
+ "type": "message",
+ "role": "assistant",
+ "model": "claude-opus-5-5",
+ "content": [
+  {
+   "type": "server_tool_use",
+   "id": "srvtoolu_fixture",
+   "name": "web_search",
+   "input": {
+    "query": "aircon"
+   }
+  },
+  {
+   "type": "web_search_tool_result",
+   "tool_use_id": "srvtoolu_fixture",
+   "content": [
+    {
+     "type": "web_search_result",
+     "url": "https://home-guide-sg.example/chemical-wash-prices",
+     "title": "home-guide-sg.example",
+     "encrypted_content": "fixture"
+    },
+    {
+     "type": "web_search_result",
+     "url": "https://frostline.example/chemical-wash",
+     "title": "frostline.example",
+     "encrypted_content": "fixture"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Both Kallang Kool Aircon and Frostline Aircon list chemical wash packages; compare what each includes.",
+   "citations": [
+    {
+     "type": "web_search_result_location",
+     "url": "https://home-guide-sg.example/chemical-wash-prices",
+     "title": "home-guide-sg.example",
+     "encrypted_index": "fixture",
+     "cited_text": "Both Kallang Kool Aircon and Frostline Aircon list chemical wash packages; compare what each includes."
+    },
+    {
+     "type": "web_search_result_location",
+     "url": "https://frostline.example/chemical-wash",
+     "title": "frostline.example",
+     "encrypted_index": "fixture",
+     "cited_text": "Both Kallang Kool Aircon and Frostline Aircon list chemical wash packages; compare what each includes."
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "input_tokens": 6900,
+  "output_tokens": 380,
+  "server_tool_use": {
+   "web_search_requests": 1
+  }
+ },
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,9 @@
+Invented business for this sample: Lorong Lime Plumbing, Toa Payoh.
+
+"Can you make me a Google review link and a QR code for the counter? We are Lorong Lime Plumbing in Toa Payoh.
+I don't have any Google key."
+
+Later in the conversation the owner pastes a Place ID from Google's Place ID Finder:
+ChIJEXAMPLEinventedPlaceId0001
+
+The Place ID above is invented. It is the right shape but points to no real place.

@@ -1,0 +1,29 @@
+Category: utility
+Name: grooming_reminder
+Samples: 1=Mei Ling, 2=Biscuit, 3=Sat 14 Dec, 4=10.30am
+Hi {{1}}, this is a reminder of {{2}}'s grooming at Kopi Paws Grooming on {{3}} at {{4}}. Reply 1 to confirm or 2 to change the time.
+---
+{{1}}, your dog is ready for pick-up at Kopi Paws Grooming in Hougang. See you soon!
+---
+Category: utility
+Your booking on {{1}} is confirmed. Book again this month and get 20% off your next groom!
+---
+Category: utility
+Hi {{1}}, your groom is on {{3}} at {2}}. Please arrive 10 minutes early.
+---
+Category: marketing
+Hi {{1}}, {{2}} {{3}} {{4}} {{5}} thanks.
+---
+Category: utility
+Your appointment is confirmed. See you soon!
+---
+Category: marketing
+Footer: You are receiving this because you joined our members list at the counter in Hougang.
+Buttons: Book my grooming slot now please | Stop promotions
+Christmas special at Kopi Paws Grooming: book any full groom in December and get a free bandana for your dog.
+---
+Category: utility
+To confirm your booking, please reply with your NRIC number and the name of your pet, {{1}}.
+---
+Category: utility
+Your Kopi Paws login code is {{1}}. Do not share it with anyone.
