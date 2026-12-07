@@ -76,9 +76,10 @@ Codex:
 
 ```bash
 codex plugin marketplace add leadlysg/leadly-skills-pack
+codex plugin add leadly-skills-pack-code@leadly-skills-pack
 ```
 
-Then install **leadly-skills-pack-code** from inside a Codex session. Update with `codex plugin marketplace upgrade`.
+Update with `codex plugin marketplace upgrade`.
 
 ## Questions
 
